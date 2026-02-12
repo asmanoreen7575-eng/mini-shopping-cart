@@ -1,0 +1,33 @@
+/* Product Card Animation */
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Product Image */
+.product-card img {
+  object-fit: cover;
+  height: 180px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Add to Cart Button */
+.add-cart-btn {
+  transition: transform 0.2s;
+}
+.add-cart-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Cart list items */
+#cart-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #dee2e6;
+}
